@@ -1,0 +1,13 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>نجمو – ربط التلفزيون</title>
+<style>body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 50% 0,#7A4FE0,#2A1270);font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;color:#fff;text-align:center}
+.c{max-width:420px;padding:28px 22px}h1{font-size:26px;margin:0 0 8px;color:#FFE58A}p{opacity:.9;line-height:1.6}.code{display:inline-block;font-size:30px;font-weight:900;letter-spacing:4px;background:rgba(0,0,0,.25);padding:6px 18px;border-radius:14px;margin:8px 0 18px;direction:ltr}
+a.b{display:block;background:linear-gradient(#FFE27A,#FFC93C);color:#3A1A00;font-weight:900;font-size:20px;padding:14px;border-radius:18px;text-decoration:none;margin:10px 0}a.s{color:#FFE58A}</style></head>
+<body><div class="c"><h1>⭐ ربط نجمو بالتلفزيون</h1><p>اضغط الزر لفتح تطبيق نجمو على موبايلك. لو أنت مشترك، هيتفتح نجمو على التلفزيون تلقائيًا.</p>
+<div class="code" id="k"></div><a class="b" id="open" href="#">افتح نجمو</a>
+<p>مش عندك التطبيق؟ <a class="s" href="https://play.google.com/store/apps/details?id=com.najmo.kids">نزّله من Google Play</a><br>أو افتح نجمو ← ركن الأهل ← «ربط التلفزيون» واكتب الكود.</p></div>
+<script>const c=(new URLSearchParams(location.search).get("c")||"").replace(/[^A-Za-z0-9]/g,"").toUpperCase().slice(0,8);
+document.getElementById("k").textContent=c?c.slice(0,4)+"-"+c.slice(4):"";
+const fb=encodeURIComponent("https://play.google.com/store/apps/details?id=com.najmo.kids");
+const u="intent://link?c="+c+"#Intent;scheme=najmo;package=com.najmo.kids;S.browser_fallback_url="+fb+";end";
+const a=document.getElementById("open");a.href=/Android/i.test(navigator.userAgent)?u:"najmo://link?c="+c;
+if(c&&/Android/i.test(navigator.userAgent))setTimeout(()=>{location.href=u},600);</script></body></html>
